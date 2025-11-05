@@ -1,0 +1,24 @@
+﻿
+@model AspNetCoreCurdDemo.Models.Student
+
+<h2>Details Student</h2>
+
+<div class="card p-4 shadow-sm">
+    <dl class="row">
+        <dt class="col-sm-3 fw-bold">Name</dt>
+        <dd class="col-sm-9">@Model.Name</dd>
+
+        <dt class="col-sm-3 fw-bold">Email</dt>
+        <dd class="col-sm-9">@Model.Email</dd>
+
+        <dt class="col-sm-3 fw-bold">Course</dt>
+        <dd class="col-sm-9">@Model.Course</dd>
+
+        <dt class="col-sm-3 fw-bold">Enrollment Date</dt>
+        <dd class="col-sm-9">@Model.EnrollmentDate.ToString("yyyy-MM-dd")</dd>
+    </dl>
+    <form>
+    <a asp-action="Edit" asp-route-id="@Model.StudentId" class="btn btn-primary">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </form>
+</div>
